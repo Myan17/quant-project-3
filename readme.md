@@ -1,3 +1,9 @@
+> **Archived — this project now lives in [quant-toolkit](https://github.com/Myan17/quant-toolkit).**
+> Its code and full commit history are preserved there under
+> [`legacy/quant-project-3`](https://github.com/Myan17/quant-toolkit/tree/main/legacy/quant-project-3).
+> The rebuilt library adds tests, a walk-forward backtest, and fixes to the
+> Sortino calculation and to weight/ticker alignment.
+
 # Project 3 — Efficient Frontier + AI Portfolio Analysis + Live News Sentiment
 
 This project extends earlier quant portfolio tools by adding AI interpretation and news-driven sentiment analysis. It gives you a full workflow that:
